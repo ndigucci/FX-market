@@ -1,0 +1,2 @@
+# FX-market
+teaching app
